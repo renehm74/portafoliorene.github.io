@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>FreeFolio - Freelancer Portfolio Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Free HTML Templates" name="keywords">
+    <meta content="Free HTML Templates" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body data-spy="scroll" data-target=".navbar" data-offset="51">
+    <!-- Navbar Start -->
+    <nav class="navbar fixed-top shadow-sm navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-lg-5">
+        <a href="index.html" class="navbar-brand ml-lg-3">
+            <h1 class="m-0 display-5"><span class="text-primary">Rene </span>Web CV</h1>
+        </a>
+        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse px-lg-3" id="navbarCollapse">
+            <div class="navbar-nav m-auto py-0">
+                <a href="#home" class="nav-item nav-link active">Inicio</a>
+                <a href="#about" class="nav-item nav-link">Acerca de Mi</a>
+                <a href="#qualification" class="nav-item nav-link">Educación y Experiencia</a>
+                <a href="#skill" class="nav-item nav-link">Mi Skills</a>
+                <a href="#service" class="nav-item nav-link">Mis Servicios</a>
+                <a href="#portfolio" class="nav-item nav-link">Mis Proyectos</a>
+                <a href="#contact" class="nav-item nav-link">Contacto</a>
+            </div>
+            <a href="#contact" class="btn btn-outline-primary d-none d-lg-block">Contratarme</a>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+
+    <!-- Video Modal Start -->
+    <div class="modal fade" id="videoModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                    <!-- 16:9 aspect ratio -->
+                    <div class="embed-responsive embed-responsive-16by9">
+                        <iframe class="embed-responsive-item" src="" id="video" allowscriptaccess="always"
+                            allow="autoplay"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Video Modal End -->
+
+
+    <!-- Header Start -->
+    <div class="container-fluid bg-primary d-flex align-items-center mb-5 py-5" id="home" style="min-height: 100vh;">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 px-5 pl-lg-0 pb-5 pb-lg-0">
+                    <img class="img-fluid w-100 rounded-circle shadow-sm" src="img/profile.jpg" alt="">
+                </div>
+                <div class="col-lg-7 text-center text-lg-left">
+                    <h3 class="text-white font-weight-normal mb-3">Hola, Soy</h3>
+                    <h1 class="display-3 text-uppercase text-primary mb-2" style="-webkit-text-stroke: 2px #ffffff;">
+                        Rene Huanca Mamani</h1>
+                    <h1 class="typed-text-output d-inline font-weight-lighter text-white"></h1>
+                
+                    <div class="typed-text d-none">Desarrollador web, Desarrollador Web, Front End Developer,
+                        Desarrollador de Aplicaciones, Administrador de Base de datos</div>
+                    <div class="d-flex align-items-center justify-content-center justify-content-lg-start pt-5">
+                        <a href="https://drive.google.com/file/d/129MUatpdW2-fw4xRCtZ6_QlPgLZgacck/view?usp=sharing" class="btn btn-outline-light mr-5">Obtener CV</a>
+                        <button type="button" class="btn-play" data-toggle="modal"
+                            data-src="https://www.youtube.com" data-target="#videoModal">
+                            <span></span>
+                        </button>
+                        <h5 class="font-weight-normal text-white m-0 ml-4 d-none d-sm-block">Play Video</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Header End -->
+
+
+    <!-- About Start -->
+    <div class="container-fluid py-5" id="about">
+        <div class="container">
+            <div class="position-relative d-flex align-items-center justify-content-center">
+                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #7e0b0b;">Acerca</h1>
+                <h1 class="position-absolute text-uppercase text-primary">Acerca de mi</h1>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-5 pb-4 pb-lg-0">
+                    <img class="img-fluid rounded w-100" src="img/about.jpg" alt="">
+                </div>
+                <div class="col-lg-7">
+                    <h3 class="mb-4">Desarrollador Web y Soporte tecnico</h3>
+                    <p>Soy desarrollador de páginas web, con experiencia en crear sitios funcionales y fáciles de usar.
+                        También tengo conocimientos en gestión de bases de datos, lo que me ayuda a organizar y manejar
+                        información de manera ordenada. Además, tengo experiencia en redes, donde sé configurar
+                        MikroTik, routers y puntos de acceso UniFi. También cuento con conocimientos en la instalación
+                        de sistemas de cámaras de seguridad, así como en el mantenimiento de computadoras e impresoras,
+                        lo que me permite adaptarme a diferentes necesidades técnicas. Me considero una persona
+                        responsable, con ganas de seguir aprendiendo y aportar con mi trabajo al crecimiento de la
+                        empresa.
+                    </p>
+                    <div class="row mb-3">
+                        <div class="col-sm-6 py-2">
+                            <h6>Nombre: <span class="text-secondary">Rene Huanca Mamani</span></h6>
+                        </div>
+                        <div class="col-sm-6 py-2">
+                            <h6>Fecha de Nacimiento: <span class="text-secondary">1 Marzo 2000</span></h6>
+                        </div>
+                        <div class="col-sm-6 py-2">
+                            <h6>Titulo: <span class="text-secondary">Técnico en Analista de sistemas</span></h6>
+                        </div>
+                        <div class="col-sm-6 py-2">
+                            <h6>Celular: <span class="text-secondary">74032796</span></h6>
+                        </div>
+                        <div class="col-sm-6 py-2">
+                            <h6>Correo Electronico: <span
+                                    class="text-secondary">rene.huanca.mamani.7403@gmail.com</span></h6>
+                        </div>
+                        <div class="col-sm-6 py-2">
+                            <h6>Dirección: <span class="text-secondary">Zona: 25 de Julio/ Calle: Casiwi </span></h6>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-outline-primary mr-4">Contrátame</a>
+                    <a href="#qualification" class="btn btn-outline-primary">Saber Más</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+
+
+    <!-- Qualification Start -->
+    <div class="container-fluid py-5" id="qualification">
+        <div class="container">
+            <div class="position-relative d-flex align-items-center justify-content-center">
+                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #7e0b0b">EDUCACIÓN
+                </h1>
+                <h1 class="position-absolute text-uppercase text-primary">Educación y Experiencia</h1>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h3 class="mb-4">Mi Educación</h3>
+                    <div class="border-left border-primary pt-2 pl-4 ml-2">
+                        <div class="position-relative mb-4">
+                            <i class="far fa-dot-circle text-primary position-absolute"
+                                style="top: 2px; left: -32px;"></i>
+                            <h5 class="font-weight-bold mb-1">Analista de Sistemas</h5>
+                            <p class="mb-2"><strong>Universidad Publica de El Alto</strong> | <small>2024</small></p>
+                            <p>Realicé mis estudios en la carrera de Ingeniería de Sistemas, lo que me permitió obtener
+                                la titulación de Técnico Superior de Analista de Sistemas.</p>
+                        </div>
+                        <div class="position-relative mb-4">
+                            <i class="far fa-dot-circle text-primary position-absolute"
+                                style="top: 2px; left: -32px;"></i>
+                            <h5 class="font-weight-bold mb-1">Mecanica Automotriz</h5>
+                            <p class="mb-2"><strong>Franz Tamayo</strong> | <small>2021</small></p>
+                            <p>Completé mis estudios en la carrera de Mecánica Automotriz, obteniendo el título de
+                                Técnico Auxiliar en Mecánica Automotriz.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h3 class="mb-4">Mi Experiencia</h3>
+                    <div class="border-left border-primary pt-2 pl-4 ml-2">
+                        <div class="position-relative mb-4">
+                            <i class="far fa-dot-circle text-primary position-absolute"
+                                style="top: 2px; left: -32px;"></i>
+                            <h5 class="font-weight-bold mb-1">Desarrollo Web</h5>
+                            <p class="mb-2"><strong>Ministerio de Defensa</strong> | <small>2025</small></p>
+                            <p>He desarrollado un sistema Web para el control y gestión de certificados de
+                                registro, el cual incorpora múltiples módulos funcionales, entre ellos: registro,
+                                generación de reportes, administración de credenciales y gestión documental. Además, el
+                                sistema incluye módulos de auditoría y control de roles, lo que permite una trazabilidad
+                                completa y una administración segura de los accesos.
+                            </p>
+                            <p>
+                                En cuanto a la seguridad, el sistema ha sido diseñado con mecanismos de protección
+                                robustos contra ataques de inyección SQL, ejecución de scripts maliciosos en JavaScript
+                                y manipulación de URLs, garantizando así la integridad de los datos y la estabilidad de
+                                la plataforma.</p>
+                            <p>
+
+                                Para el almacenamiento de la información, se implementó una base de datos relacional
+                                utilizando PostgreSQL, lo que asegura un manejo eficiente, escalable y confiable de los
+                                datos.</p>
+                        </div>
+                        <div class="position-relative mb-4">
+                            <i class="far fa-dot-circle text-primary position-absolute"
+                                style="top: 2px; left: -32px;"></i>
+                            <h5 class="font-weight-bold mb-1">Soporte de redes</h5>
+                            <p class="mb-2"><strong>Unidad de tecnologías de información y comunicación</strong> |
+                                <small>2024</small>
+                            </p>
+                            <p>Durante mi estadía en la Unidad de Tecnología, llevé a cabo la configuración e
+                                instalación de dispositivos de red como Mikrotik, routers y equipos UniFi, incluyendo la
+                                implementación de portales cautivos para control de acceso. Además, brindé soporte
+                                técnico a diversas unidades, asegurando el correcto funcionamiento de los sistemas y la
+                                resolución eficiente de incidencias.</p>
+                        </div>
+                        <div class="position-relative mb-4">
+                            <i class="far fa-dot-circle text-primary position-absolute"
+                                style="top: 2px; left: -32px;"></i>
+                            <h5 class="font-weight-bold mb-1">Diseñador grafico</h5>
+                            <p class="mb-2"><strong>Unidad de tecnologías de información y comunicación</strong> |
+                                <small>2024</small>
+                            </p>
+                            <p>Durante mi tiempo en la Unidad de Tecnologías de Información y Comunicación, trabajé en
+                                el diseño y creación de materiales gráficos para diversas campañas y proyectos internos.
+                            </p>
+                        </div>
+                        <div class="position-relative mb-4">
+                            <i class="far fa-dot-circle text-primary position-absolute"
+                                style="top: 2px; left: -32px;"></i>
+                            <h5 class="font-weight-bold mb-1">Soporte tecnico & secretariado</h5>
+                            <p class="mb-2"><strong>Instituto de Investigacion UPEA</strong> | <small>2024</small></p>
+                            <p>Durante mi tiempo en el Instituto de Investigación UPEA, brindé soporte técnico y
+                                administrativo, gestionando la documentación y facilitando la comunicación entre
+                                departamentos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Qualification End -->
+
+
+    <!-- Skill Start -->
+    <div class="container-fluid py-5" id="skill">
+        <div class="container">
+            <div class="position-relative d-flex align-items-center justify-content-center">
+                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #7e0b0b">Skills</h1>
+                <h1 class="position-absolute text-uppercase text-primary">My Skills</h1>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="skill mb-4">
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her19.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>Visual Studio Code</strong> <br> Editor de Codigo</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her3.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>C#</strong> <br> Lenguaje de Programación</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her4.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>C++</strong> <br> Lenguaje de Programación</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her9.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>Java</strong> <br> Lenguaje de Programación</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her6.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>CSS</strong> <br> Lenguaje de Estilos</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her8.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>HTML</strong> <br> Lenguaje de marcado de Hipertexto</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her2.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>Bootstrap</strong> Framework de codigo abierto <br> </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her10.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>Javascript</strong> <br> Lenguaje de Programación</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her11.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>Laravel</strong> <br> Framework</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her7.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>GitHub</strong> <br> Plataforma de desarrollo colaborativo</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her1.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>Android Studio</strong> <br> Entorno de Desarrollo Integrado</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="skill mb-4">
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her14.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>PhP</strong> <br> Lenguaje de Programación </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her13.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>Oracle</strong> <br> Gestor de Base de Datos</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her12.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>MySQL</strong> <br> Gestor de Base de Datos</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her15.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>Postgresql</strong> <br> Gestor de Base de Datos</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her17.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>SQLite</strong> <br> Gestor de Base de Datos</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her16.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>Sketchup</strong> <br> Software de modelado 3D</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her5.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>Canvas</strong> <br> Software de diseño gráfico</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her18.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>UniFi</strong> <br> Plataforma de hardware y software</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her22.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>Winbox</strong> <br> Administrador de MikroTik, RouterOs, Switches
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her20.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>Virtual Box</strong> <br> Software de virtualización</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-nbqr">
+                            <div class="card-horizontal">
+                                <div class="card-header">
+                                    <img src="img/her21.png" alt="Escudo NBQR" class="logo">
+                                </div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li><strong>Vmware</strong> <br> Software de virtualización</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Skill End -->
+
+
+    <!-- Services Start -->
+    <div class="container-fluid pt-5" id="service">
+        <div class="container">
+            <div class="position-relative d-flex align-items-center justify-content-center">
+                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #7e0b0b">Servicios</h1>
+                <h1 class="position-absolute text-uppercase text-primary">Mis Servicios</h1>
+            </div>
+            <div class="row pb-3">
+                <div class="col-lg-4 col-md-6 text-center mb-5">
+                    <div class="d-flex align-items-center justify-content-center mb-4">
+                        <i class="fa fa-2x fa-laptop service-icon bg-primary text-white mr-3"></i>
+                        <h4 class="font-weight-bold m-0">Diseño web</h4>
+                    </div>
+                    <p>Tengo conocimientos en diseño web responsivo y accesible, utilizando las últimas tecnologías y tendencias.</p>
+                    
+                </div>
+                <div class="col-lg-4 col-md-6 text-center mb-5">
+                    <div class="d-flex align-items-center justify-content-center mb-4">
+                        <i class="fa fa-2x fa-laptop-code service-icon bg-primary text-white mr-3"></i>
+                        <h4 class="font-weight-bold m-0">Desarrollo web</h4>
+                    </div>
+                    <p>Poseo experiencia en el desarrollo de aplicaciones web que integran módulos de compra, gestión administrativa, generación de reportes y cálculos estadísticos. Estas soluciones están orientadas a optimizar procesos operativos, facilitar la toma de decisiones y mejorar la eficiencia en la gestión de datos.</p>
+
+                </div>
+                <div class="col-lg-4 col-md-6 text-center mb-5">
+                    <div class="d-flex align-items-center justify-content-center mb-4">
+                        <i class="fa fa-2x fa-solid fa-cog service-icon bg-primary text-white mr-3"></i>
+                        <h4 class="font-weight-bold m-0">Soporte Técnico</h4>
+                    </div>
+                    <p>Ofrezco soporte técnico para resolver problemas relacionados con hardware y software, así como asesoramiento en la implementación de soluciones tecnológicas.</p>
+                </div>
+                <div class="col-lg-4 col-md-6 text-center mb-5">
+                    <div class="d-flex align-items-center justify-content-center mb-4">
+                        <i class="fa fa-2x fa-solid fa-image service-icon bg-primary text-white mr-3"></i>
+                        <h4 class="font-weight-bold m-0">Diseño Gráfico</h4>
+                    </div>
+                    <p>Poseo habilidades en diseño gráfico, creando identidades visuales atractivas y efectivas para marcas y productos.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Services End -->
+
+
+    <!-- Portfolio Start -->
+    <div class="container-fluid pt-5 pb-3" id="portfolio">
+        <div class="container">
+            <div class="position-relative d-flex align-items-center justify-content-center">
+                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #7e0303;">Galeria</h1>
+                <h1 class="position-absolute text-uppercase text-primary">Mi Portafolio</h1>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center mb-2">
+                    <ul class="list-inline mb-4" id="portfolio-flters">
+                        <li class="btn btn-sm btn-outline-primary m-1 active" data-filter="*">Todo</li>
+                        <li class="btn btn-sm btn-outline-primary m-1" data-filter=".second">Diseño y Desarrollo</li>
+                        <li class="btn btn-sm btn-outline-primary m-1" data-filter=".third">Marketing</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row portfolio-container">
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/op1.png" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/op1.png" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                            <a href="img/op2.png" data-lightbox="portfolio"></a>
+                            <a href="img/op3.png" data-lightbox="portfolio"></a>
+                            <a href="img/op4.png" data-lightbox="portfolio"></a>
+                            <a href="img/cont1.png" data-lightbox="portfolio"></a>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/opa1.png" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/opa1.png" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                            <a href="img/opa2.png" data-lightbox="portfolio"></a>
+                            <a href="img/opa3.png" data-lightbox="portfolio"></a>
+                            <a href="img/cont1.png" data-lightbox="portfolio"></a>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/asis1.png" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/asis1.png" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                            <a href="img/asis2.png" data-lightbox="portfolio"></a>
+                            <a href="img/asis3.png" data-lightbox="portfolio"></a>
+                            <a href="img/asis4.png" data-lightbox="portfolio"></a>
+                            <a href="img/asis5.png" data-lightbox="portfolio"></a>
+                            <a href="img/asis6.png" data-lightbox="portfolio"></a>
+                            <a href="img/cont1.png" data-lightbox="portfolio"></a>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/age1.png" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/age1.png" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                            <a href="img/age2.png" data-lightbox="portfolio"></a>
+                            <a href="img/age3.png" data-lightbox="portfolio"></a>
+                            <a href="img/age4.png" data-lightbox="portfolio"></a>
+                            <a href="img/age5.png" data-lightbox="portfolio"></a>
+                            <a href="img/age6.png" data-lightbox="portfolio"></a>
+                            <a href="img/cont1.png" data-lightbox="portfolio"></a>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/lib1.png" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/lib1.png" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                            <a href="img/lib2.png" data-lightbox="portfolio"></a>
+                            <a href="img/lib3.png" data-lightbox="portfolio"></a>
+                            <a href="img/lib4.png" data-lightbox="portfolio"></a>
+                            <a href="img/lib5.png" data-lightbox="portfolio"></a>
+                            <a href="img/cont1.png" data-lightbox="portfolio"></a>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/dis1.jpg" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/dis1.jpg" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                            <a href="img/cont1.png" data-lightbox="portfolio"></a>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/dis2.jpg" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/dis2.jpg" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                            <a href="img/cont1.png" data-lightbox="portfolio"></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/dis3.png" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/dis3.png" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                            <a href="img/cont1.png" data-lightbox="portfolio"></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/dis4.png" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/dis4.png" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                            <a href="img/cont1.png" data-lightbox="portfolio"></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/dis5.png" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/dis5.png" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                            <a href="img/cont1.png" data-lightbox="portfolio"></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/dis6.jpg" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/dis6.jpg" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                            <a href="img/cont1.png" data-lightbox="portfolio"></a>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/dis13.jpg" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/dis13.jpg" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                            <a href="img/cont1.png" data-lightbox="portfolio"></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/dis14.png" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/dis14.png" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                            <a href="img/cont1.png" data-lightbox="portfolio"></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/dis15.jpg" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/dis15.jpg" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                            <a href="img/cont1.png" data-lightbox="portfolio"></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/dis16.png" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/dis16.png" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                            <a href="img/cont1.png" data-lightbox="portfolio"></a>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+    <!-- Portfolio End -->
+
+    <!-- Contact Start -->
+    <div class="container-fluid py-5" id="contact">
+        <div class="container">
+            <div class="position-relative d-flex align-items-center justify-content-center">
+                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #7e0b0b;">Contacto</h1>
+                <h1 class="position-absolute text-uppercase text-primary">Contactese</h1>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="contact-form text-center">
+                        <div id="success"></div>
+                        <form name="sentMessage" id="contactForm" novalidate="novalidate">
+                            <div class="form-row">
+                                <div class="control-group col-sm-6">
+                                    <input type="text" class="form-control p-4" id="name" placeholder="Introdusca su Nombre o Institución"
+                                        required="required" data-validation-required-message="Por favor ingrese su nombre o Institución" />
+                                    <p class="help-block text-danger"></p>
+                                </div>
+                                <div class="control-group col-sm-6">
+                                    <input type="email" class="form-control p-4" id="email" placeholder="Introdusca su Correo Electrónico"
+                                        required="required"
+                                        data-validation-required-message="Por favor ingrese su Correo Electrónico" />
+                                    <p class="help-block text-danger"></p>
+                                </div>
+                            </div>
+                            <div class="control-group">
+                                <textarea class="form-control py-3 px-4" rows="5" id="message" placeholder="Cual es su Mensaje"
+                                    required="required"
+                                    data-validation-required-message="Por favor ingrese su mensaje"></textarea>
+                                <p class="help-block text-danger"></p>
+                            </div>
+                            <div>
+                                <button class="btn btn-outline-primary" type="submit" id="sendMessageButton">Enviar Mensaje</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Contact End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-primary text-white mt-5 py-5 px-sm-3 px-md-5">
+        <div class="container text-center py-5">
+            <div class="d-flex justify-content-center mb-4">
+                <a class="btn btn-light btn-social mr-2" href="https://m.facebook.com/rene.huanca.mamani.337997/"><i class="fab fa-facebook-f"></i></a>
+                <a class="btn btn-light btn-social mr-2" href="https://bo.linkedin.com/in/rene-huanca-mamani-10004236b?trk=people-guest_people_search-card&original_referer=https%3A%2F%2Fwww.linkedin.com%2F"><i class="fab fa-linkedin-in"></i></a>
+                <a class="btn btn-light btn-social mr-2" href="https://api.whatsapp.com/send?phone=59174032796"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p class="m-0">&copy; <a class="text-white font-weight-bold" href="#">Portafolio</a>. Desarrollador web <a class="text-white font-weight-bold" href="https://htmlcodex.com">Rene Huanca Mamani</a>
+            </p>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Scroll to Bottom -->
+    <i class="fa fa-2x fa-angle-down text-white scroll-to-bottom"></i>
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-outline-dark px-0 back-to-top"><i class="fa fa-angle-double-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/typed/typed.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Contact Javascript File -->
+    <script src="mail/jqBootstrapValidation.min.js"></script>
+    <script src="mail/contact.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const form = document.getElementById('contactForm');
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            if (!name || !email || !message) {
+                alert('Por favor completa todos los campos.');
+                return;
+            }
+            const phone = '59174032796';
+
+            const text =
+                `Nuevo mensaje desde el portafolio:\n` +
+                `Nombre o Institución: ${name}\n` +
+                `Correo Electrónico: ${email}\n` +
+                `Mensaje:${message}`;
+
+            const url = `https://api.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(text)}`;
+            window.open(url, '_blank');
+        });
+    });
+    </script>
+</body>
+
+</html>
